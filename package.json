@@ -1,0 +1,30 @@
+{
+  "name": "e41251668-tugas14-code-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tugas Pertemuan 14: Review Proyek Kode, Self-Review, dan Refactoring Standarisasi Coding.",
+  "scripts": {
+    "test": "jest --coverage",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "branches": 70,
+        "functions": 70,
+        "lines": 70,
+        "statements": 70
+      }
+    }
+  },
+  "devDependencies": {
+    "eslint": "^9.21.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.5.2"
+  }
+}
