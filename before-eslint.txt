@@ -1,0 +1,206 @@
+﻿
+D:\IDEEE\sm3\standarkode\tugas\repos-tugas14\src\authService.js
+   1:1   error    Unexpected var, use let or const instead                       no-var
+   1:18  error    Strings must use singlequote                                   quotes
+   1:25  error    Missing semicolon                                              semi
+   2:1   error    Unexpected var, use let or const instead                       no-var
+   2:18  error    Strings must use singlequote                                   quotes
+   2:30  error    Missing semicolon                                              semi
+   3:1   error    Unexpected var, use let or const instead                       no-var
+   3:18  error    Strings must use singlequote                                   quotes
+   3:49  error    Missing semicolon                                              semi
+   5:1   warning  Function 'chk' has too many lines (54). Maximum allowed is 50  max-lines-per-function
+   6:3   error    Unexpected var, use let or const instead                       no-var
+   6:32  error    Strings must use singlequote                                   quotes
+   6:46  error    Strings must use singlequote                                   quotes
+   6:50  error    Missing semicolon                                              semi
+   7:9   error    Expected '!==' and instead saw '!='                            eqeqeq
+   7:22  error    Expected '!==' and instead saw '!='                            eqeqeq
+   7:25  error    Strings must use singlequote                                   quotes
+   8:12  error    Expected '!==' and instead saw '!='                            eqeqeq
+   8:26  error    Expected '!==' and instead saw '!='                            eqeqeq
+   8:29  error    Strings must use singlequote                                   quotes
+   9:7   warning  Unexpected console statement                                   no-console
+   9:19  error    Strings must use singlequote                                   quotes
+   9:43  error    Missing semicolon                                              semi
+  10:13  error    Expected '===' and instead saw '=='                            eqeqeq
+  11:16  error    Expected '===' and instead saw '=='                            eqeqeq
+  12:18  error    Expected '===' and instead saw '=='                            eqeqeq
+  13:26  error    Missing semicolon                                              semi
+  14:24  error    Strings must use singlequote                                   quotes
+  14:36  error    Missing semicolon                                              semi
+  15:23  error    Strings must use singlequote                                   quotes
+  15:27  error    Missing semicolon                                              semi
+  16:27  error    Missing semicolon                                              semi
+  18:26  error    Missing semicolon                                              semi
+  19:24  error    Strings must use singlequote                                   quotes
+  19:31  error    Missing semicolon                                              semi
+  20:23  error    Strings must use singlequote                                   quotes
+  20:45  error    Missing semicolon                                              semi
+  21:27  error    Missing semicolon                                              semi
+  24:25  error    Missing semicolon                                              semi
+  25:22  error    Strings must use singlequote                                   quotes
+  25:29  error    Missing semicolon                                              semi
+  26:21  error    Strings must use singlequote                                   quotes
+  26:37  error    Missing semicolon                                              semi
+  30:18  error    Expected '===' and instead saw '=='                            eqeqeq
+  31:26  error    Missing semicolon                                              semi
+  32:24  error    Strings must use singlequote                                   quotes
+  32:33  error    Missing semicolon                                              semi
+  33:23  error    Strings must use singlequote                                   quotes
+  33:35  error    Missing semicolon                                              semi
+  34:27  error    Missing semicolon                                              semi
+  36:26  error    Missing semicolon                                              semi
+  37:24  error    Strings must use singlequote                                   quotes
+  37:34  error    Missing semicolon                                              semi
+  38:23  error    Strings must use singlequote                                   quotes
+  38:32  error    Missing semicolon                                              semi
+  39:26  error    Missing semicolon                                              semi
+  42:25  error    Missing semicolon                                              semi
+  43:22  error    Strings must use singlequote                                   quotes
+  43:29  error    Missing semicolon                                              semi
+  44:21  error    Strings must use singlequote                                   quotes
+  44:41  error    Missing semicolon                                              semi
+  48:21  error    Missing semicolon                                              semi
+  49:18  error    Strings must use singlequote                                   quotes
+  49:25  error    Missing semicolon                                              semi
+  50:17  error    Strings must use singlequote                                   quotes
+  50:36  error    Missing semicolon                                              semi
+  53:19  error    Missing semicolon                                              semi
+  54:16  error    Strings must use singlequote                                   quotes
+  54:23  error    Missing semicolon                                              semi
+  55:15  error    Strings must use singlequote                                   quotes
+  55:34  error    Missing semicolon                                              semi
+  57:13  error    Missing semicolon                                              semi
+  60:25  error    Missing semicolon                                              semi
+
+D:\IDEEE\sm3\standarkode\tugas\repos-tugas14\src\orderProcessor.js
+   1:1   error    Unexpected var, use let or const instead                     no-var
+   1:5   error    'unusedOrderFlag' is assigned a value but never used         no-unused-vars
+   1:27  error    Missing semicolon                                            semi
+   3:1   warning  Function 'p' has too many lines (65). Maximum allowed is 50  max-lines-per-function
+   4:22  error    Expected '===' and instead saw '=='                          eqeqeq
+   5:30  error    Strings must use singlequote                                 quotes
+   5:39  error    Missing semicolon                                            semi
+   7:3   error    Unexpected var, use let or const instead                     no-var
+   7:12  error    Missing semicolon                                            semi
+   8:8   error    Unexpected var, use let or const instead                     no-var
+   9:5   error    Unexpected var, use let or const instead                     no-var
+   9:17  error    Missing semicolon                                            semi
+  11:32  error    Strings must use singlequote                                 quotes
+  11:44  error    Missing semicolon                                            semi
+  13:23  error    Missing semicolon                                            semi
+  16:3   error    Unexpected var, use let or const instead                     no-var
+  16:12  error    Missing semicolon                                            semi
+  17:9   error    Expected '===' and instead saw '=='                          eqeqeq
+  17:12  error    Strings must use singlequote                                 quotes
+  19:18  error    Missing semicolon                                            semi
+  21:19  error    Missing semicolon                                            semi
+  23:18  error    Missing semicolon                                            semi
+  25:16  error    Expected '===' and instead saw '=='                          eqeqeq
+  25:19  error    Strings must use singlequote                                 quotes
+  27:19  error    Missing semicolon                                            semi
+  29:19  error    Missing semicolon                                            semi
+  31:19  error    Missing semicolon                                            semi
+  35:19  error    Missing semicolon                                            semi
+  37:12  error    Missing semicolon                                            semi
+  41:3   error    Unexpected var, use let or const instead                     no-var
+  41:16  error    Missing semicolon                                            semi
+  42:3   error    Unexpected var, use let or const instead                     no-var
+  42:13  error    Missing semicolon                                            semi
+  43:9   error    Expected '===' and instead saw '=='                          eqeqeq
+  44:30  error    Missing semicolon                                            semi
+  47:3   error    Unexpected var, use let or const instead                     no-var
+  47:13  error    Missing semicolon                                            semi
+  48:9   error    Expected '===' and instead saw '=='                          eqeqeq
+  48:12  error    Strings must use singlequote                                 quotes
+  49:11  error    Missing semicolon                                            semi
+  52:13  error    Missing semicolon                                            semi
+  54:17  error    Missing semicolon                                            semi
+  56:17  error    Missing semicolon                                            semi
+  60:3   error    Unexpected var, use let or const instead                     no-var
+  60:24  error    Missing semicolon                                            semi
+  61:3   warning  Unexpected console statement                                 no-console
+  61:15  error    Strings must use singlequote                                 quotes
+  61:35  error    Missing semicolon                                            semi
+  62:3   error    Unexpected var, use let or const instead                     no-var
+  69:4   error    Missing semicolon                                            semi
+  70:11  error    Missing semicolon                                            semi
+  73:23  error    Missing semicolon                                            semi
+
+D:\IDEEE\sm3\standarkode\tugas\repos-tugas14\src\reportGenerator.js
+   1:1   error    Unexpected var, use let or const instead                       no-var
+   1:5   error    'tempCache' is assigned a value but never used                 no-unused-vars
+   1:21  error    Missing semicolon                                              semi
+   3:1   warning  Function 'gen' has too many lines (63). Maximum allowed is 50  max-lines-per-function
+   4:26  error    Expected '===' and instead saw '=='                            eqeqeq
+   5:31  error    Strings must use singlequote                                   quotes
+   5:72  error    Strings must use singlequote                                   quotes
+   5:80  error    Missing semicolon                                              semi
+   8:3   error    Unexpected var, use let or const instead                       no-var
+   8:13  error    Missing semicolon                                              semi
+   9:8   error    Unexpected var, use let or const instead                       no-var
+  10:5   error    Unexpected var, use let or const instead                       no-var
+  10:19  error    Missing semicolon                                              semi
+  11:19  error    Expected '===' and instead saw '=='                            eqeqeq
+  11:22  error    Strings must use singlequote                                   quotes
+  14:20  error    Missing semicolon                                              semi
+  17:18  error    Missing semicolon                                              semi
+  22:16  error    Expected '===' and instead saw '=='                            eqeqeq
+  23:30  error    Strings must use singlequote                                   quotes
+  23:84  error    Strings must use singlequote                                   quotes
+  23:91  error    Missing semicolon                                              semi
+  26:3   error    Unexpected var, use let or const instead                       no-var
+  26:12  error    Missing semicolon                                              semi
+  27:3   error    Unexpected var, use let or const instead                       no-var
+  27:20  error    Missing semicolon                                              semi
+  28:3   error    Unexpected var, use let or const instead                       no-var
+  28:20  error    Missing semicolon                                              semi
+  29:8   error    Unexpected var, use let or const instead                       no-var
+  30:21  error    Missing semicolon                                              semi
+  32:20  error    Missing semicolon                                              semi
+  35:20  error    Missing semicolon                                              semi
+  39:3   error    Unexpected var, use let or const instead                       no-var
+  39:35  error    Missing semicolon                                              semi
+  40:3   error    Unexpected var, use let or const instead                       no-var
+  40:32  error    Missing semicolon                                              semi
+  41:3   error    Unexpected var, use let or const instead                       no-var
+  41:14  error    Strings must use singlequote                                   quotes
+  41:19  error    Missing semicolon                                              semi
+  43:12  error    Strings must use singlequote                                   quotes
+  43:18  error    Missing semicolon                                              semi
+  45:12  error    Strings must use singlequote                                   quotes
+  45:20  error    Missing semicolon                                              semi
+  47:12  error    Strings must use singlequote                                   quotes
+  47:17  error    Missing semicolon                                              semi
+  50:3   error    Unexpected var, use let or const instead                       no-var
+  50:13  error    Strings must use singlequote                                   quotes
+  50:23  error    Missing semicolon                                              semi
+  51:15  error    Strings must use singlequote                                   quotes
+  51:38  error    Strings must use singlequote                                   quotes
+  51:42  error    Missing semicolon                                              semi
+  52:15  error    Strings must use singlequote                                   quotes
+  52:33  error    Strings must use singlequote                                   quotes
+  52:37  error    Missing semicolon                                              semi
+  53:15  error    Strings must use singlequote                                   quotes
+  53:32  error    Strings must use singlequote                                   quotes
+  53:36  error    Missing semicolon                                              semi
+  54:15  error    Strings must use singlequote                                   quotes
+  54:35  error    Strings must use singlequote                                   quotes
+  54:39  error    Missing semicolon                                              semi
+  55:15  error    Strings must use singlequote                                   quotes
+  55:32  error    Strings must use singlequote                                   quotes
+  55:36  error    Missing semicolon                                              semi
+  56:15  error    Strings must use singlequote                                   quotes
+  56:32  error    Strings must use singlequote                                   quotes
+  56:36  error    Missing semicolon                                              semi
+  57:15  error    Strings must use singlequote                                   quotes
+  57:30  error    Missing semicolon                                              semi
+  58:3   warning  Unexpected console statement                                   no-console
+  58:19  error    Missing semicolon                                              semi
+  70:4   error    Missing semicolon                                              semi
+  73:25  error    Missing semicolon                                              semi
+
+✖ 196 problems (190 errors, 6 warnings)
+  172 errors and 0 warnings potentially fixable with the `--fix` option.
+

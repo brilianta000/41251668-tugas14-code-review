@@ -1,0 +1,6 @@
+﻿Checking formatting...
+[warn] eslint.config.js
+[warn] src/authService.js
+[warn] src/orderProcessor.js
+[warn] src/reportGenerator.js
+[warn] Code style issues found in 4 files. Run Prettier with --write to fix.
