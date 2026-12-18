@@ -25,7 +25,10 @@ module.exports = [
       eqeqeq: 'error',
       semi: ['error', 'always'],
       quotes: ['error', 'single', { avoidEscape: true }],
-      'max-lines-per-function': ['warn', { max: 50, skipBlankLines: true, skipComments: true }]
+      'max-lines-per-function': [
+        'warn',
+        { max: 50, skipBlankLines: true, skipComments: true }
+      ]
     }
   }
 ];
